@@ -1,0 +1,8 @@
+
+{
+  "name": "BrightSmile AI Receptionist",
+  "description": "A super-human AI voice agent for a dental clinic that handles bookings and patient inquiries in real-time.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
